@@ -1,16 +1,14 @@
-## Hi there 👋
+## Olá! ✨
+Sou Layanna, analista de dados que se aventurou nesse mundo da tecnologia desde 2025. Atualmente trabalho na Secretaria de Saúde da cidade do Recife, onde desenvolvo dashboards gerando insights que permitem acompanhar o desempenho de indicadores, monitorar resultados e apoiar a tomada de decisão da alta gestão. 
 
-<!--
-**layannadelgado/layannadelgado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Ferramentas
 
-Here are some ideas to get you started:
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-00589C?style=for-the-badge&logo=microsoft&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-228B22?style=for-the-badge&logo=analytics&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003366?style=for-the-badge&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Redes Sociais
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/layannadelgado/)
